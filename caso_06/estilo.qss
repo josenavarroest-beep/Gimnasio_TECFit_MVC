@@ -1,0 +1,97 @@
+QMainWindow {
+    background-color: #f1f5f9;
+}
+QTabWidget::pane {
+    border: 1px solid #cbd5e1;
+    background-color: #ffffff;
+    border-radius: 8px;
+}
+QTabBar::tab {
+    background-color: #e2e8f0;
+    color: #1e293b;
+    padding: 10px 20px;
+    font-weight: bold;
+    border-top-left-radius: 6px;
+    border-top-right-radius: 6px;
+    margin-right: 4px;
+}
+QTabBar::tab:selected {
+    background-color: #1e3a8a;
+    color: #ffffff;
+}
+QLabel {
+    color: #1e293b;
+    font-size: 13px;
+    font-weight: bold;
+}
+QLabel#lbl_titulo {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 12px;
+    border-radius: 8px;
+    font-size: 17px;
+}
+QLabel#lbl_reporte {
+    background-color: #f8fafc;
+    border: 1px solid #cbd5e1;
+    border-radius: 8px;
+    padding: 20px;
+    font-size: 15px;
+    color: #0f172a;
+}
+QLineEdit, QComboBox {
+    background-color: #f8fafc;
+    border: 1px solid #94a3b8;
+    border-radius: 6px;
+    padding: 7px 10px;
+    font-size: 13px;
+    color: #0f172a;
+}
+QLineEdit:focus, QComboBox:focus {
+    border: 2px solid #1e3a8a;
+    background-color: #ffffff;
+}
+QPushButton {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    border-radius: 6px;
+    padding: 9px 16px;
+    font-weight: bold;
+    font-size: 13px;
+}
+QPushButton:hover {
+    background-color: #2563eb;
+}
+QPushButton#btn_registrar_clase, QPushButton#btn_inscribir {
+    background-color: #16a34a;
+}
+QPushButton#btn_registrar_clase:hover, QPushButton#btn_inscribir:hover {
+    background-color: #15803d;
+}
+QPushButton#btn_anular {
+    background-color: #dc2626;
+}
+QPushButton#btn_anular:hover {
+    background-color: #b91c1c;
+}
+QPushButton#btn_limpiar_clase {
+    background-color: #64748b;
+}
+QPushButton#btn_mostrar_todas {
+    background-color: #0284c7;
+}
+QHeaderView::section {
+    background-color: #1e3a8a;
+    color: #ffffff;
+    padding: 7px;
+    font-weight: bold;
+    border: none;
+}
+QTableWidget {
+    background-color: #ffffff;
+    border: 1px solid #cbd5e1;
+    border-radius: 6px;
+    gridline-color: #e2e8f0;
+    selection-background-color: #dbeafe;
+    selection-color: #1e3a8a;
+}

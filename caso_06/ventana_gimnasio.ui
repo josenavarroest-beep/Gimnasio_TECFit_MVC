@@ -1,0 +1,284 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<ui version="4.0">
+ <class>MainWindow</class>
+ <widget class="QMainWindow" name="MainWindow">
+  <property name="geometry">
+   <rect>
+    <x>0</x>
+    <y>0</y>
+    <width>1050</width>
+    <height>740</height>
+   </rect>
+  </property>
+  <property name="windowTitle">
+   <string>TEC Azuay - Gimnasio TEC Fit (MVC)</string>
+  </property>
+  <widget class="QWidget" name="centralwidget">
+   <layout class="QVBoxLayout" name="verticalLayout_principal">
+    <item>
+     <widget class="QLabel" name="lbl_titulo">
+      <property name="font">
+       <font>
+        <pointsize>16</pointsize>
+        <bold>true</bold>
+       </font>
+      </property>
+      <property name="text">
+       <string>SISTEMA DE GESTIÓN MVC-GIMNASIO TEC FIT</string>
+      </property>
+      <property name="alignment">
+       <set>Qt::AlignCenter</set>
+      </property>
+     </widget>
+    </item>
+    <item>
+     <widget class="QTabWidget" name="tabWidget">
+      <property name="currentIndex">
+       <number>0</number>
+      </property>
+      <widget class="QWidget" name="tab_clases">
+       <attribute name="title">
+        <string>1. Clases Grupales</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_clases">
+        <item>
+         <layout class="QFormLayout" name="formLayout_clases">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_nombre">
+            <property name="text">
+             <string>NOMBRE DE LA CLASE:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QLineEdit" name="txt_nombre_clase">
+            <property name="placeholderText">
+             <string>Ej: CrossFit, Zumba...</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_precio">
+            <property name="text">
+             <string>PRECIO ($):</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="txt_precio_clase">
+            <property name="placeholderText">
+             <string>Ej: 4.50</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="0">
+           <widget class="QLabel" name="label_cupos">
+            <property name="text">
+             <string>CUPOS DISPONIBLES:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="2" column="1">
+           <widget class="QLineEdit" name="txt_cupos_clase">
+            <property name="placeholderText">
+             <string>Ej: 20</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_btn_clases">
+          <item>
+           <widget class="QPushButton" name="btn_limpiar_clase">
+            <property name="text">
+             <string>Limpiar</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_registrar_clase">
+            <property name="text">
+             <string>Registrar Clase</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_buscar">
+          <item>
+           <widget class="QLineEdit" name="txt_buscar_clase">
+            <property name="placeholderText">
+             <string>Buscar clase por nombre...</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_buscar_clase">
+            <property name="text">
+             <string>Buscar</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_mostrar_todas">
+            <property name="text">
+             <string>Mostrar Todas</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tabla_clases">
+          <column>
+           <property name="text">
+            <string>Código</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Nombre</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Precio ($)</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Cupos</string>
+           </property>
+          </column>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tab_inscripciones">
+       <attribute name="title">
+        <string>2. Inscripciones</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_inscripciones">
+        <item>
+         <layout class="QFormLayout" name="formLayout_inscripciones">
+          <item row="0" column="0">
+           <widget class="QLabel" name="label_sel_clase">
+            <property name="text">
+             <string>CLASE GRUPAL:</string>
+            </property>
+           </widget>
+          </item>
+          <item row="0" column="1">
+           <widget class="QComboBox" name="cbx_clases"/>
+          </item>
+          <item row="1" column="0">
+           <widget class="QLabel" name="label_cantidad">
+            <property name="text">
+             <string>CANTIDAD DE CUPOS (MÁX. 3):</string>
+            </property>
+           </widget>
+          </item>
+          <item row="1" column="1">
+           <widget class="QLineEdit" name="txt_cantidad">
+            <property name="placeholderText">
+             <string>Ingrese 1, 2 o 3</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <layout class="QHBoxLayout" name="horizontalLayout_btn_ins">
+          <item>
+           <widget class="QPushButton" name="btn_inscribir">
+            <property name="text">
+             <string>Inscribir</string>
+            </property>
+           </widget>
+          </item>
+          <item>
+           <widget class="QPushButton" name="btn_anular">
+            <property name="text">
+             <string>Anular Inscripción Seleccionada</string>
+            </property>
+           </widget>
+          </item>
+         </layout>
+        </item>
+        <item>
+         <widget class="QTableWidget" name="tabla_inscripciones">
+          <column>
+           <property name="text">
+            <string>N.º</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Cód. Clase</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Cantidad</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Total ($)</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Fecha</string>
+           </property>
+          </column>
+          <column>
+           <property name="text">
+            <string>Estado</string>
+           </property>
+          </column>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+      <widget class="QWidget" name="tab_reporte">
+       <attribute name="title">
+        <string>3. Reporte General</string>
+       </attribute>
+       <layout class="QVBoxLayout" name="verticalLayout_reporte">
+        <item>
+         <widget class="QLabel" name="lbl_reporte">
+          <property name="font">
+           <font>
+            <pointsize>12</pointsize>
+           </font>
+          </property>
+          <property name="text">
+           <string>Reporte General del Gimnasio</string>
+          </property>
+          <property name="alignment">
+           <set>Qt::AlignLeading|Qt::AlignLeft|Qt::AlignTop</set>
+          </property>
+         </widget>
+        </item>
+        <item>
+         <widget class="QPushButton" name="btn_reporte">
+          <property name="text">
+           <string>Actualizar Reporte</string>
+          </property>
+         </widget>
+        </item>
+       </layout>
+      </widget>
+     </widget>
+    </item>
+   </layout>
+  </widget>
+  <widget class="QMenuBar" name="menubar"/>
+  <widget class="QStatusBar" name="statusbar"/>
+ </widget>
+ <resources/>
+ <connections/>
+</ui>
